@@ -1,0 +1,9 @@
+Incident Triage Summary
+======================
+Total alerts: 5
+HIGH: 1
+MEDIUM: 2
+LOW: 2
+Internal: 1
+External: 2
+N/A: 2
